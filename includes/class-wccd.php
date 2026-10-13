@@ -58,7 +58,8 @@ class WCCD {
 
 		$sandbox = get_option( 'wccd-sandbox' );
 
-		if ( $sandbox || ( wccd_admin::get_the_file( '.pem' ) && get_option( 'wccd-cert-activation' ) ) ) {
+		/* Senza estensione SOAP il buono non può essere verificato, il metodo di pagamento non viene mostrato */
+		if ( class_exists( 'SoapClient' ) && ( $sandbox || ( wccd_admin::get_the_file( '.pem' ) && get_option( 'wccd-cert-activation' ) ) ) ) {
 
 			$methods[] = 'WCCD_Teacher_Gateway';
 
