@@ -1,7 +1,7 @@
 === ilGhera Carta Docente for WooCommerce ===
 Contributors: ghera74
 Tags: WooCommerce, payment gateway, Carta Docente, Carte Cultura, 18app
-Stable tag: 1.5.6
+Stable tag: 1.5.7
 Requires at least: 4.0
 Tested up to: 7.1
 License: GPLv3
@@ -75,6 +75,12 @@ https://youtu.be/CU00ZZBZplI
 5. Metodo di pagamento in pagina di checkout
 
 == Changelog ==
+
+= 1.5.7 =
+Data di rilascio: 15 Ottobre, 2026
+
+    * Compatibilità: WooCommerce 11.2.1
+    * Correzione bug: niente fatal se manca l'estensione PHP SOAP
 
 = 1.5.6 =
 Data di rilascio: 8 Ottobre, 2026
