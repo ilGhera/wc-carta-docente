@@ -142,6 +142,8 @@ class WCCD_Admin {
 				'Mostre ed eventi culturali',
 				'Spettacoli dal vivo',
 				'Musei',
+				'Strumenti musicali',
+				'Trasporti',
 			);
 
 			$beni       = array_map( 'sanitize_title', $beni_index );

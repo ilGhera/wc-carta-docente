@@ -256,6 +256,16 @@ class WCCD_Teacher_Gateway extends WC_Payment_Gateway {
 			$purchasable      = str_replace( '(', '', $purchasable );
 			$purchasable      = str_replace( ')', '', $purchasable );
 			$bene             = strtolower( str_replace( ' ', '-', $purchasable ) );
+
+			/*Diciture alternative con cui il portale può indicare lo stesso ambito*/
+			$aliases = array(
+				'servizi-di-trasporto-di-persone' => 'trasporti',
+			);
+
+			if ( isset( $aliases[ $bene ] ) ) {
+				$bene = $aliases[ $bene ];
+			}
+
 			$output           = array();
 			$count_categories = count( $wccd_categories );
 
