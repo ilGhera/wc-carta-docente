@@ -79,205 +79,205 @@ https://youtu.be/CU00ZZBZplI
 = 1.5.11 =
 Data di rilascio: 26 Novembre, 2026
 
-    * Compatibilità: WooCommerce 11.3.1
+* Compatibilità: WooCommerce 11.3.1
 
 = 1.5.10 =
 Data di rilascio: 19 Novembre, 2026
 
-    * Correzione bug: link al premium nella lingua dell'utente, con tracciamento
+* Correzione bug: link al premium nella lingua dell'utente, con tracciamento
 
 = 1.5.9 =
 Data di rilascio: 12 Novembre, 2026
 
-    * Compatibilità: WooCommerce 11.3.0
+* Compatibilità: WooCommerce 11.3.0
 
 = 1.5.8 =
 Data di rilascio: 5 Novembre, 2026
 
-    * Compatibilità: WooCommerce 11.2.2
-    * Miglioramento: nuovi ambiti Carta del Docente 2025/26 «Strumenti musicali» e «Trasporti», riconosciuto anche come «Servizi di trasporto di persone»
+* Compatibilità: WooCommerce 11.2.2
+* Miglioramento: nuovi ambiti Carta del Docente 2025/26 «Strumenti musicali» e «Trasporti», riconosciuto anche come «Servizi di trasporto di persone»
 
 = 1.5.7 =
 Data di rilascio: 15 Ottobre, 2026
 
-    * Compatibilità: WooCommerce 11.2.1
-    * Correzione bug: niente fatal se manca l'estensione PHP SOAP
+* Compatibilità: WooCommerce 11.2.1
+* Correzione bug: niente fatal se manca l'estensione PHP SOAP
 
 = 1.5.6 =
 Data di rilascio: 8 Ottobre, 2026
 
-    * Compatibilità: WooCommerce 11.2.0
+* Compatibilità: WooCommerce 11.2.0
 
 = 1.5.5 =
 Data di rilascio: 24 Settembre, 2026
 
-    * Compatibilità: WooCommerce 11.1.2
+* Compatibilità: WooCommerce 11.1.2
 
 = 1.5.4 =
 Data di rilascio: 10 Settembre, 2026
 
-    * Compatibilità: WooCommerce 11.1.0
+* Compatibilità: WooCommerce 11.1.0
 
 = 1.5.3 =
 Data di rilascio: 20 Agosto, 2026
 
-    * Compatibilità: WordPress 7.1
+* Compatibilità: WordPress 7.1
 
 = 1.5.2 =
 Data di rilascio: 14 Agosto, 2026
 
-    * Correzione bug: correggi format publiccode.yml (CdD) per validazione standard
-    * Correzione bug: sposta license a livello root nel publiccode.yml
-    * Correzione bug: aggiungi organisation field al publiccode.yml
+* Correzione bug: correggi format publiccode.yml (CdD) per validazione standard
+* Correzione bug: sposta license a livello root nel publiccode.yml
+* Correzione bug: aggiungi organisation field al publiccode.yml
 
 = 1.5.1 =
 Data di rilascio: 13 Marzo, 2026
 
-    * Sicurezza: Corretto path traversal nella cancellazione certificato (CVE-2026-2421)
+* Sicurezza: Corretto path traversal nella cancellazione certificato (CVE-2026-2421)
 
 = 1.5.0 =
 Data di rilascio: 4 Febbraio, 2026
 
-    * Implementazione: Mostra data di scadenza del certificato .pem
-    * Implementazione: Gestione password solo per certificati con chiave privata cifrata
-    * Miglioramento: Utilizzo WP_Filesystem API per upload certificato
-    * Miglioramento: Aggiornato certificato demo
-    * Update: Supporto WP 6.9
+* Implementazione: Mostra data di scadenza del certificato .pem
+* Implementazione: Gestione password solo per certificati con chiave privata cifrata
+* Miglioramento: Utilizzo WP_Filesystem API per upload certificato
+* Miglioramento: Aggiornato certificato demo
+* Update: Supporto WP 6.9
 
 = 1.4.7 =
 Data di rilascio: 22 Dicembre, 2025
 
-    * Correzione bug: Caricamento file WSDL tramite filesystem invece di URL
-    * Correzione bug: Gestione eccezioni SOAP con isset()
+* Correzione bug: Caricamento file WSDL tramite filesystem invece di URL
+* Correzione bug: Gestione eccezioni SOAP con isset()
 
 = 1.4.6 =
 Data di rilascio: 6 Dicembre, 2025
 
-    * Correzione bug: Gestione eccezioni SOAP in modalità sandbox
+* Correzione bug: Gestione eccezioni SOAP in modalità sandbox
 
 = 1.4.5 =
 Data di rilascio: 29 Settembre, 2025
 
-    * Implementazione: Cambio nome plugin
-    * Implementazione: Nuove immagini
-    * Update: Supporto WC 10
+* Implementazione: Cambio nome plugin
+* Implementazione: Nuove immagini
+* Update: Supporto WC 10
 
 = 1.4.4 =
 Data di rilascio: 21 Maggio, 2025
 
-    * Update: Supporto WP 6.8
-    * Update: Supporto WC 9.5
-    * Implementazione: WordPress Coding standards
+* Update: Supporto WP 6.8
+* Update: Supporto WC 9.5
+* Implementazione: WordPress Coding standards
 
 = 1.4.3 =
 Data di rilascio: 24 Ottobre, 2024
 
-    * Correzione bug : Ordine con buono inferiore al valore a carrello non interrotto. 
+* Correzione bug : Ordine con buono inferiore al valore a carrello non interrotto. 
 
 = 1.4.2 =
 Data di rilascio: 22 Ottobre, 2024
 
-    * Implementazione: WSDL cache none 
+* Implementazione: WSDL cache none 
 
 = 1.4.1 =
 Data di rilascio: 22 Ottobre, 2024
 
-    * Implementazione: Nuovo file WSDL 
-    * Implementazione: Rimosso metodo check(2) no più supportato da CdD 
+* Implementazione: Nuovo file WSDL 
+* Implementazione: Rimosso metodo check(2) no più supportato da CdD 
 
 = 1.4.0 =
 Data di rilascio: 22 Gennaio, 2024
 
-    * Implementazione: Supporto WooCommerce HPOS 
-    * Implementazione: (Premium) Opzione esclusione spese di spedizione dal pagamento 
-    * Correzione bug: Creation of dynamic property deprecated in PHP 8.2
+* Implementazione: Supporto WooCommerce HPOS 
+* Implementazione: (Premium) Opzione esclusione spese di spedizione dal pagamento 
+* Correzione bug: Creation of dynamic property deprecated in PHP 8.2
 
 = 1.3.1 =
 Data di rilascio: 2 Maggio, 2023
 
-    Bug: Mancato sistema di traduzione in nome e descrizione metodo di pagamento
-    Bug: Richiamo file JS non necessario in versione free
-    Bug: Rimossa libreria non necessaria in versione free
+Bug: Mancato sistema di traduzione in nome e descrizione metodo di pagamento
+Bug: Richiamo file JS non necessario in versione free
+Bug: Rimossa libreria non necessaria in versione free
 
 = 1.3.0 =
 Data di rilascio: 15 Aprile, 2023
 
-    * Implementazione: (Premium) Opzione ordini in sospeso 
-    * Implementazione: (Premium) Opzione personalizzazione email per ordini completati manualmente
-    * Implementazione: (Premium) Opzione personalizzazione email per ordini rifiutati per buono non valido
-    * Implementazione: WordPress Coding standards
-    * Update: POT file
-    * Bug: (Premium) Buono docente non presente in dettagli ordine in caso di trasformazione in voucher
-    * Bug: (Premium) Metodo di pagamento disponibile dopo voucher applicato in modalità sandbox
+* Implementazione: (Premium) Opzione ordini in sospeso 
+* Implementazione: (Premium) Opzione personalizzazione email per ordini completati manualmente
+* Implementazione: (Premium) Opzione personalizzazione email per ordini rifiutati per buono non valido
+* Implementazione: WordPress Coding standards
+* Update: POT file
+* Bug: (Premium) Buono docente non presente in dettagli ordine in caso di trasformazione in voucher
+* Bug: (Premium) Metodo di pagamento disponibile dopo voucher applicato in modalità sandbox
 
 = 1.2.2 =
 Data di rilascio: 24 Ottobre, 2022
 
-    * Update: Nuovo certificato per funzionalità Sandbox 
+* Update: Nuovo certificato per funzionalità Sandbox 
 
 = 1.2.1 =
 Data di rilascio: 23 Giugno, 2022
 
-    * Correzione bug: Errore controllo abbinamenti Categorie/ Beni Carta del Docente
+* Correzione bug: Errore controllo abbinamenti Categorie/ Beni Carta del Docente
 
 = 1.2.0 =
 Data di rilascio: 2 Giugno, 2022
 
-    * Implementazione: Nuova funzionalità sandbox
-    * Implementazione: (Premium) Mostra metodo di pagamento solo se consentito dai prodotti presenti a carrello
-    * Correzione bug: Codice Carta del Docente mancante in email di conferma d'ordine
+* Implementazione: Nuova funzionalità sandbox
+* Implementazione: (Premium) Mostra metodo di pagamento solo se consentito dai prodotti presenti a carrello
+* Correzione bug: Codice Carta del Docente mancante in email di conferma d'ordine
 
 = 1.1.1 =
 Data di rilascio: 2 Aprile, 2022
 
-    * Correzione bug: Mancato salvataggio singolo abbinamento categoria WP/ Bene Carta del Docente
+* Correzione bug: Mancato salvataggio singolo abbinamento categoria WP/ Bene Carta del Docente
 
 = 1.1.0 =
 Data di rilascio: 22 Maggio, 2021
 
-    * Implementazione: (Premium) Opzione di conversione buono Carta del Docente in codice sconto applicato a carrello nel caso il valore del buono non sia inferiore al totale a carrello
-    * Implementazione: Interfaccia migliorata. 
+* Implementazione: (Premium) Opzione di conversione buono Carta del Docente in codice sconto applicato a carrello nel caso il valore del buono non sia inferiore al totale a carrello
+* Implementazione: Interfaccia migliorata. 
 
 = 1.0.3 =
 Data di rilascio: 10 Febbraio, 2020
 
-    * Correzione bug: Categorie impostabili limitate
+* Correzione bug: Categorie impostabili limitate
 
 = 1.0.2 =
 Data di rilascio: 09 Novembre, 2019
 
-    * Correzione bug: Denominazione ambito "Libri e testi (anche in formato digitale)" errata.
+* Correzione bug: Denominazione ambito "Libri e testi (anche in formato digitale)" errata.
 
 = 1.0.1 =
 Data di rilascio: 02 Ottobre, 2019
 
-    * Implementazione: Possibilità di abbinare differenti categorie WooCommeerce allo stesso "bene" Carta del Docente .
-    * Correzione bug: Categorie beni Carta del Docente mancanti.
+* Implementazione: Possibilità di abbinare differenti categorie WooCommeerce allo stesso "bene" Carta del Docente .
+* Correzione bug: Categorie beni Carta del Docente mancanti.
 
 = 1.0.0 =
 Data di rilascio: 27 Giugno, 2019
 
-    * Correzione bug: SOAP-ERROR: Parsing WSDL: Couldn't load from .../wp-content/plugins/wc-carta-docente/includes/VerificaVoucher.wsdl' : failed to load external entity .../wp-content/plugins/wc-carta-docente/includes/VerificaVoucher.wsdl
+* Correzione bug: SOAP-ERROR: Parsing WSDL: Couldn't load from .../wp-content/plugins/wc-carta-docente/includes/VerificaVoucher.wsdl' : failed to load external entity .../wp-content/plugins/wc-carta-docente/includes/VerificaVoucher.wsdl
 
 = 0.9.3 =
 Data di rilascio: 8 Novembre, 2018
 
-    * Implementazione: Possibilità di abbinare differenti "beni" Carta del Docente alla stessa categoria WooCommeerce.
-    * Implementazione: Aggiornata gamma "beni" disponibili.
+* Implementazione: Possibilità di abbinare differenti "beni" Carta del Docente alla stessa categoria WooCommeerce.
+* Implementazione: Aggiornata gamma "beni" disponibili.
 
 = 0.9.2 =
 Data di rilascio: 27 Agosto, 2018
 
-    * Correzione bug: Richiesta password utilizzata per creare il certificato caricato dall'utente.
+* Correzione bug: Richiesta password utilizzata per creare il certificato caricato dall'utente.
 
 = 0.9.1 =
 Data di rilascio: 27 Agosto, 2018
 
-    * Implementazione: Attivazione certificato come richiesto dalla piattaforma Carta del Docente.
-    * Implementazione: Attivazione del sistema di pagamento solo ad attivazione certificato completata.
-    * Correzione bug: Errato path certificato in istanza classe wccd_soap_client.
+* Implementazione: Attivazione certificato come richiesto dalla piattaforma Carta del Docente.
+* Implementazione: Attivazione del sistema di pagamento solo ad attivazione certificato completata.
+* Correzione bug: Errato path certificato in istanza classe wccd_soap_client.
 
 = 0.9.0 =
 Data di rilascio: 2 Luglio, 2018
 
-    * Prima release.
+* Prima release.
