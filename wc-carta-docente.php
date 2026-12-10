@@ -10,7 +10,7 @@
  * Stable tag: 1.5.11
  * Author URI: https://ilghera.com
  * Requires at least: 4.0
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * WC tested up to: 11.3.1
  * Text Domain: wccd
  * Domain Path: /languages
