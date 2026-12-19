@@ -104,20 +104,23 @@ class WCCD_Teacher_Gateway extends WC_Payment_Gateway {
 			return $available_gateways;
 		}
 
-		// Costruisci la mappatura categoria WooCommerce -> bene CdD
-		$cat_to_bene_map = array();
-		
+		// Costruisci la mappatura bene CdD -> categorie WooCommerce (con tutte le sottocategorie)
+		$bene_to_cats = array();
+
 		foreach ( $categories as $cat ) {
 			if ( is_array( $cat ) ) {
-				$cat_id = current( $cat );
-				$bene   = key( $cat );
-				$cat_to_bene_map[ $cat_id ] = $bene;
+				$bene = key( $cat );
+				$bene_to_cats[ $bene ][] = current( $cat );
 			}
 		}
 
 		// Se non ci sono mappature, non modificare i gateway
-		if ( empty( $cat_to_bene_map ) ) {
+		if ( empty( $bene_to_cats ) ) {
 			return $available_gateways;
+		}
+
+		foreach ( $bene_to_cats as $bene => $bene_cats ) {
+			$bene_to_cats[ $bene ] = self::expand_cats_with_children( $bene_cats );
 		}
 
 		$cart_items = WC()->cart->get_cart_contents();
@@ -143,13 +146,9 @@ class WCCD_Teacher_Gateway extends WC_Payment_Gateway {
 
 			$product_beni = array();
 			
-			// Per ogni categoria del prodotto
-			foreach ( $terms as $term ) {
-				$cat_id = $term->term_id;
-				
-				// Se questa categoria è mappata a un bene CdD
-				if ( isset( $cat_to_bene_map[ $cat_id ] ) ) {
-					$bene = $cat_to_bene_map[ $cat_id ];
+			// Per ogni bene le cui categorie (o sottocategorie) includono il prodotto
+			foreach ( $bene_to_cats as $bene => $bene_cat_ids ) {
+				if ( self::product_in_cats( $product_id, $bene_cat_ids ) ) {
 					$product_beni[ $bene ] = true;
 				}
 			}
@@ -302,22 +301,11 @@ class WCCD_Teacher_Gateway extends WC_Payment_Gateway {
 
 		if ( is_array( $cats ) && ! empty( $wccd_categories ) ) {
 
+			$cats = self::expand_cats_with_children( $cats );
+
 			foreach ( $items as $item ) {
-				$terms = get_the_terms( $item['product_id'], 'product_cat' );
-				$ids   = array();
 
-				if ( is_array( $terms ) ) {
-
-					foreach ( $terms as $term ) {
-
-						$ids[] = $term->term_id;
-
-					}
-				}
-
-				$results = array_intersect( $ids, $cats );
-
-				if ( ! is_array( $results ) || empty( $results ) ) {
+				if ( ! self::product_in_cats( $item['product_id'], $cats ) ) {
 
 					$output = false;
 					continue;
@@ -327,6 +315,77 @@ class WCCD_Teacher_Gateway extends WC_Payment_Gateway {
 		}
 
 		return $output;
+
+	}
+
+
+	/**
+	 * Aggiunge alle categorie indicate tutte le loro sottocategorie, a ogni livello.
+	 *
+	 * @param array $cats gli id delle categorie abbinate.
+	 *
+	 * @return int[] gli id delle categorie e dei discendenti, senza duplicati
+	 */
+	public static function expand_cats_with_children( $cats ) {
+
+		$output = array();
+
+		if ( ! is_array( $cats ) ) {
+			return $output;
+		}
+
+		foreach ( $cats as $cat_id ) {
+
+			$cat_id = absint( $cat_id );
+
+			if ( ! $cat_id ) {
+				continue;
+			}
+
+			$output[] = $cat_id;
+			$children = get_term_children( $cat_id, 'product_cat' );
+
+			if ( is_array( $children ) ) {
+
+				foreach ( $children as $child_id ) {
+
+					$output[] = absint( $child_id );
+
+				}
+			}
+		}
+
+		return array_values( array_unique( $output ) );
+
+	}
+
+
+	/**
+	 * Verifica se il prodotto è assegnato ad almeno una delle categorie indicate.
+	 *
+	 * @param int   $product_id l'id del prodotto.
+	 * @param array $cat_ids    gli id delle categorie (già espanse con le sottocategorie).
+	 *
+	 * @return bool
+	 */
+	public static function product_in_cats( $product_id, $cat_ids ) {
+
+		$terms = get_the_terms( $product_id, 'product_cat' );
+
+		if ( ! is_array( $terms ) ) {
+			return false;
+		}
+
+		$cat_ids = array_map( 'intval', (array) $cat_ids );
+
+		foreach ( $terms as $term ) {
+
+			if ( in_array( (int) $term->term_id, $cat_ids, true ) ) {
+				return true;
+			}
+		}
+
+		return false;
 
 	}
 
